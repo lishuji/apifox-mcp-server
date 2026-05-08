@@ -32,7 +32,7 @@
   "homepage": "https://github.com/lishuji/apifox-mcp-server#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
-    "axios": "^1.6.0",
+    "axios": "^1.15.2",
     "yaml": "^2.3.4"
   },
   "devDependencies": {
